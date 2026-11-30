@@ -141,7 +141,7 @@ Die Logzeilen gehen zusätzlich an Loki, wenn in `config.json` `"loki": {"url": 
 
 Hängt ein Bild, obwohl auf oi-o-mat nichts mehr malt, schreibt `systemctl kill -s USR1 img-o-mat` im Container, wo jeder Thread des Dienstes gerade steht, ins Journal (`journalctl -u img-o-mat`). Das vor einem Neustart ausführen, sonst ist die Spur weg.
 
-Das Dashboard und das Ziel liegen im Monitoring-Stack (Tonwerk-AI, `deploy/monitoring/`).
+Das Dashboard und das Ziel liegen im Monitoring-Stack (Repository `Marcel/monitoring` in Gitea).
 
 ## Entwickeln
 
